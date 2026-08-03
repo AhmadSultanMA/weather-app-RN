@@ -64,6 +64,3 @@ npm run android
 npm start
 ```
 
-## 📄 License
-
-MIT License. Created for educational and project purposes.
